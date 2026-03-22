@@ -1,0 +1,27 @@
+# ============================================================
+#  .gitignore — Bibliothèque en Ligne
+#  Fichiers à NE PAS envoyer sur GitHub
+# ============================================================
+
+# ── Fichiers uploadés par les utilisateurs ──
+assets/img/couvertures/
+assets/pdf/
+assets/livres-pdf/
+
+# ── Dépendances Composer (trop lourd, se réinstalle avec "composer install") ──
+vendor/
+
+# ── Fichiers système Windows / Mac ──
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ── Éditeurs de code ──
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs Apache / PHP ──
+*.log
+error_log
